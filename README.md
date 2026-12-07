@@ -84,7 +84,7 @@ On Linux or macOS:
 On Windows:
 
 ```bash
-tic-tac-toe.exe
+.\tic-tac-toe.exe
 ```
 
 ## Project Structure
